@@ -1,0 +1,1 @@
+This is the home page where I will have links to the documentation of all my Free Code Camp projects starting with the Weather App!
